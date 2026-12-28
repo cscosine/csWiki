@@ -257,3 +257,10 @@ All tests pass - the package works independently of the repository structure.
 - **Development:** `pytest`, `pytest-cov`, `mypy`, `ruff`, `pre-commit`
 
 Install all with: `pip install -e .[dev]`
+
+---
+
+## License
+
+[MIT](LICENSE), except the third-party content listed in [THIRD_PARTY.md](THIRD_PARTY.md): the pages and images
+from Pro Git are under CC BY-NC-SA 3.0.
